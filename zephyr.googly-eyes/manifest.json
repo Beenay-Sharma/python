@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "zephyr.googly-eyes",
+  "name": "Googly eyes",
+  "version": "1.0.0",
+  "author": "zephyr",
+  "description": "Two googly eyes in the bar that roll toward your cursor, macOS style.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "GooglyEyes.qml"
+  },
+  "barWidget": {
+    "displayName": "Googly eyes",
+    "description": "Two eyes that follow your cursor across the screen",
+    "category": "Fun",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  }
+}
